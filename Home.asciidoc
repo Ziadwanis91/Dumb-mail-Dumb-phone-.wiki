@@ -1,0 +1,13 @@
+Welcome to the Dumb-mail-Dumb
+***
+-phone- wiki!
+# ## ## ### ### _**`* > 
+apt update 
+apt upgrade 
+apt install git 
+git clone https://github.com/dumb mail/Ziadwanis91
+cd dumb mail
+ls
+Pip2 install requests 
+Pip2 install mechanize 
+Python dumb mail.py
